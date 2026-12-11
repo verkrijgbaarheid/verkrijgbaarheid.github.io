@@ -22,6 +22,24 @@
   p { margin: 0 0 1rem; }
   .en { color: #555; font-size: .95rem; border-top: 1px solid #ddd; padding-top: 1rem; margin-top: 2rem; }
   a { color: #17497A; }
+  .event { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+  .event h2 { font-size: 1.15rem; margin: 0 0 .75rem; }
+  .event dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1rem; margin: 0 0 1rem; }
+  .event dt { font-weight: 600; }
+  .event dd { margin: 0; }
+  .event ol { margin: 0 0 1rem; padding-left: 1.2rem; }
+  .knop { display: inline-block; background: #17497A; color: #fff; text-decoration: none; font-weight: 600;
+          padding: .6rem 1.1rem; border-radius: 6px; }
+  .knop:hover { background: #0f3357; }
+  .partners { border-top: 1px solid #ddd; margin-top: 2rem; padding-top: 1.25rem; }
+  .partners-label { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: #777; margin: 0 0 .75rem; }
+  .partners-rij { display: flex; flex-wrap: wrap; gap: 1.25rem 2.5rem; align-items: center; }
+  .partner { display: flex; align-items: center; gap: .75rem; color: inherit; text-decoration: none; }
+  .partner img { height: 48px; width: auto; display: block; }
+  .partner span { font-size: .9rem; line-height: 1.3; }
+  .partner span b { display: block; font-weight: 600; color: #1a1a1a; }
+  .partner span small { color: #777; font-size: .8rem; }
+  .partner:hover b { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -31,11 +49,38 @@
   <p class="datum">Verschijnt op 27 januari 2027</p>
   <p>Hoe verkrijgbaar willen Nederlanders alcohol, tabak, cannabis, MDMA en andere drugs hebben: verboden, verkocht
      onder strikte regels of vrij te koop? Op 27 januari presenteren we de resultaten van een representatief onderzoek
-     onder Nederlanders tijdens de onderzoekspresentatie in het Institute for Advanced Study (UvA). Direct daarna staan
-     alle resultaten op deze website.</p>
+     onder Nederlanders tijdens een onderzoekspresentatie in het Institute for Advanced Study (UvA). Vanaf 15:00 uur
+     staan alle resultaten op deze website.</p>
+  <section class="event">
+    <h2>Onderzoekspresentatie</h2>
+    <dl>
+      <dt>Wanneer</dt><dd>Woensdag 27 januari 2027, 15:00–17:00 uur</dd>
+      <dt>Waar</dt><dd>Institute for Advanced Study (UvA), <a href="https://maps.app.goo.gl/GEvvssM9wXQDmjX88">Oude Turfmarkt 147, Amsterdam</a></dd>
+    </dl>
+    <ol>
+      <li>Opening door prof. dr. Han van der Maas</li>
+      <li>Presentatie van de resultaten door Timo van Ommeren</li>
+      <li>Paneldiscussie met onder meer prof. dr. Wim van den Brink en prof. dr. Han van der Maas</li>
+    </ol>
+    <p>De bijeenkomst wordt georganiseerd in samenwerking met <a href="https://leapnl.nl">LEAP Nederland</a> (Law Enforcement Action Partnership). Het aantal plaatsen is beperkt.</p>
+    <a class="knop" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=zcrxoIxhA0S5RXb7PWh05UZnXtlPdBdIsT2eM0dOTVRUNURBVkVIOEdWNzZEWUpBTjgxVFRBQ0VDQyQlQCN0PWcu">Schrijf u in</a>
+  </section>
   <p>Contact: <a href="mailto:t.q.vanommeren@uva.nl">t.q.vanommeren@uva.nl</a></p>
+  <div class="partners">
+    <p class="partners-label">De bijeenkomst is een samenwerking van</p>
+    <div class="partners-rij">
+      <a class="partner" href="https://ias.uva.nl">
+        <img src="logo-uva-ias.png" alt="Logo Institute for Advanced Study, Universiteit van Amsterdam">
+        <span><b>Institute for Advanced Study</b><small>Universiteit van Amsterdam</small></span>
+      </a>
+      <a class="partner" href="https://leapnl.nl">
+        <img src="logo-leap.png" alt="Logo LEAP Nederland">
+        <span><b>LEAP Nederland</b><small>Law Enforcement Action Partnership</small></span>
+      </a>
+    </div>
+  </div>
   <p class="en">The Dutch on the availability of alcohol, tobacco and drugs. An interactive report by the University of
-     Amsterdam in collaboration with Kieskompas, to be published on 27 January 2027.</p>
+     Amsterdam in collaboration with Kieskompas, to be published on 27 January 2027, following a presentation at the Institute for Advanced Study in Amsterdam (15:00–17:00). <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=zcrxoIxhA0S5RXb7PWh05UZnXtlPdBdIsT2eM0dOTVRUNURBVkVIOEdWNzZEWUpBTjgxVFRBQ0VDQyQlQCN0PWcu">Register here</a>.</p>
 </main>
 </body>
 </html>
